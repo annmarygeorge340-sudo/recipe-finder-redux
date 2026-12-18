@@ -36,7 +36,7 @@ function RecipeCard({ recipe }) {
 
   return (
     <Card
-      className="h-100 shadow-sm overflow-hidden"
+   className="recipe-card h-100 shadow-sm overflow-hidden"
       onClick={handleCardClick}
       style={{ cursor: "pointer" }}
     >

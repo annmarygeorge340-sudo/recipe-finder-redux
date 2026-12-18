@@ -1,4 +1,5 @@
 import React from 'react'
+import { FaHeart, FaHome } from 'react-icons/fa'
 import { Link } from 'react-router-dom'
 
 function Header() {
@@ -13,11 +14,11 @@ function Header() {
 
         <div className="d-flex align-items-center gap-4">
           <Link to="/" className="text-decoration-none fw-semibold" style={{ color: '#3B2923' }}>
-            Home
+           <FaHome color='brown' /> Home
           </Link>
 
           <Link to="/favourites" className="text-decoration-none fw-semibold" style={{ color: '#3B2923' }}>
-            Favourites
+            Favourites <FaHeart color='red' />
           </Link>
         </div>
 

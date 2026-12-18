@@ -74,6 +74,13 @@ const handleClearSearch = () => {
   setHasSearched(false);
 };
 
+const handleExploreRecipes = () => {
+  popularRecipesRef.current?.scrollIntoView({
+    behavior: "smooth",
+    block: "start",
+  });
+};
+
   return (
     <div>
       {/* Hero Section */}
@@ -97,12 +104,13 @@ const handleClearSearch = () => {
               and find inspiration for your next meal.
             </p>
 
-            <button
-              className="btn px-4 py-3 text-white fw-semibold"
-              style={{ backgroundColor: "#3B2923" }}
-            >
-              Explore Recipes
-            </button>
+          <button
+           className="btn px-4 py-3 text-white fw-semibold"
+    style={{ backgroundColor: "#3B2923" }}
+     onClick={handleExploreRecipes}
+  >
+  Explore Recipes
+</button>
           </div>
 
           <div className="col-lg-6 text-center mt-5 mt-lg-0">
